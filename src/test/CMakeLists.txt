@@ -132,6 +132,7 @@ set(test_sources
   include.cpp
   input_action_input.cpp
   input_argv_input.cpp
+  input_constructors.cpp
   input_file_input.cpp
   input_mmap_input.cpp
   input_read_input.cpp
@@ -147,7 +148,9 @@ set(test_sources
   internal_ascii_utility.cpp
   internal_base_inputs.cpp
   internal_char_scan_traits.cpp
+  internal_concepts.cpp
   internal_constexpr.cpp
+  internal_constraints.cpp
   internal_copy_input.cpp
   internal_data_and_size.cpp
   internal_endian.cpp
@@ -155,6 +158,7 @@ set(test_sources
   internal_file_input.cpp
   internal_file_mapper.cpp
   internal_get_eol_rule_char.cpp
+  internal_input_with_funcs.cpp
   internal_inputs_lines.cpp
   internal_integer_bswap.cpp
   internal_integer_size.cpp
@@ -259,6 +263,7 @@ set(test_sources
   stream_analyze_traits.cpp
   stream_alloc_buffer.cpp
   stream_array_buffer.cpp
+  stream_constructors.cpp
   stream_cstream_input.cpp
   stream_cstring_input.cpp
   stream_discard_input.cpp
